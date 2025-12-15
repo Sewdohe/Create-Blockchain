@@ -1,0 +1,4 @@
+// 1.21.1	2025-08-12T22:35:47.0243348	Tags for minecraft:block mod id createblockchain
+822d44a3f924dcb872e78e8193748abf37ba0447 data/minecraft/tags/block/mineable/pickaxe.json
+822d44a3f924dcb872e78e8193748abf37ba0447 data/minecraft/tags/block/needs_iron_tool.json
+01463f533a212fc45b62365d6faa64879f05b4f0 data/minecraft/tags/block/replaceable.json

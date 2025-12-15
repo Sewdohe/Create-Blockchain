@@ -1,0 +1,5 @@
+// 1.21.1	2025-08-14T22:25:23.473522224	Global Loot Modifiers : createblockchain
+703afcae3ce137dbfddcc1b6d05e49d29f91357d data/createblockchain/loot_modifiers/miner_core_in_treasure.json
+78a3c631c7e99f994532ce3fe522d414569f5454 data/createblockchain/loot_modifiers/miner_core_in_trial_chambers.json
+751b91f551b1128ab36be2ca33ed2b858636060d data/createblockchain/loot_modifiers/piggy_banks_in_chests.json
+29e5f6e423461c7c947308d2091d8ee97e8d9c95 data/neoforge/loot_modifiers/global_loot_modifiers.json

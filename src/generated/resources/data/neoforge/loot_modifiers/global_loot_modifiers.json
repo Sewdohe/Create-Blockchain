@@ -1,0 +1,8 @@
+{
+  "entries": [
+    "createblockchain:miner_core_in_treasure",
+    "createblockchain:piggy_banks_in_chests",
+    "createblockchain:miner_core_in_trial_chambers"
+  ],
+  "replace": false
+}
